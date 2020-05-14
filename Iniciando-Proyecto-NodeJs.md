@@ -56,6 +56,20 @@ Ejemplo : :
 
 ```
 
+### Instalar Express
+
+Una vez iniciacio el proyecto es necesario comenzar a instalar nuestras dependencias, para ello comenzamos con express.
+En node para instalar cosas usamos el gestor de paquetes [npm](https://www.npmjs.com/).
+
+
+Comando a Ejecutar : 
+
+ `npm i --save express`
+> Nota: se puede correr como `npm install` o `npm i` . Notese que se establece la bandera --save, eso siginifica que la dependecia es necesaria para todo el proyecto .Existen depencias que solo se deben ejecutar en el entorno de desarollo, tales como **nodemon**, en esos casos se corre el comando de la siguiente forma: 
+`npm i --save-dev <name-depencia>`
+
+
+Una vez ejecutado tendremos en nuestro *scaffolding* una nueva carpeta : node_modules.
 
 
 
