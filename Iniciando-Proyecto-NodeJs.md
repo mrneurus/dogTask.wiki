@@ -9,7 +9,9 @@ Comando de inicio :
 
 Se desplegara en la consolala configuracion interactiva de un archivo package.json, donde vivira nuestra configuracion.
 
-`
+Ejemplo : :
+
+```json
 {
   "name": "dogtask",
   "version": "1.0.0",
@@ -36,8 +38,7 @@ Se desplegara en la consolala configuracion interactiva de un archivo package.js
   "homepage": "https://github.com/mrneurus/dogTask#readme"
 }
 
-`
-
+```
 
 
 
