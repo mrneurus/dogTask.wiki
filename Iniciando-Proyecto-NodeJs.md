@@ -71,6 +71,14 @@ Comando a Ejecutar :
 
 Una vez ejecutado tendremos en nuestro *scaffolding* una nueva carpeta : node_modules.
 
+### Instalar Nodemon
+Esta depencia nos sirve para que nuestra app este todo el tiempo a la escucha , evitando que al momento de correr cambios tngamos que reiniciar la misma
+
+Comando a Ejecutar : 
+
+`npm i --save-dev nodemon`
+
+
 
 
 
