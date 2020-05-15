@@ -49,10 +49,68 @@ Lo que renderiza :
     <h1>Pug - node template engine</h1>
     <div id="container" class="col">
       <p>You are amazing</p>
-      <p>Pug is a terse and simple templating language with a strong focus on performance and powerful features.</p>
+      <p>Pug is a terse and simple templating language with a
+       strong focus on performance and powerful features.</p>
     </div>
   </body>
 </html>
 ```
+### Usando Pug ::
+Primero instalamos pug en nuestro proyecto, para esto antes es necesario detener el servidor .
+
+Ejecutamos : 
+`npm i --save pug`
+
+Ahora reiniciamos el servidor con nuestro `npm start`
+
+Una vez que contemos con pug instalado, podemos crear nuestra carpeta de vistas, por convencion vamos a llamarla "views".
+
+### Habilitando el path y pug en nuestro proyecto :: 
+
+Primero en nuestro index.js principal, debemos llamar al path, el cual nos dara la posibilidad de acceder a los filieSystem de nuestro proyecto para elllo agragamos : 
+
+
+
+```js
+const express = require ('express');
+const routes = require('./routes')
+const path = require('path')//nos permite acceder al filesystem del proyecto
+
+const app = express();
+
+// agregamos una ruta 
+app.use('/', routes() )
+
+app.listen(4000);
+```
+Luego hablitamos el template engine y agregamos la ruta de las vistas con el siguiente codigo:
+
+```js
+app.set('view engine','pug')
+app.set('views',path.join(__dirname,'./views'))
+ ```
+Completo quedaria asi nuesto index.js principal
+
+```js
+const express = require ('express');
+const routes = require('./routes')
+const path = require('path')//nos permite acceder al filesystem del proyecto
+
+const app = express();
+// habilitamos nuestro TEMPLATE ENGINE
+app.set('view engine','pug')
+// agregamos la ruta de las vistas
+app.set('views',path.join(__dirname,'./views'))
+// agregamos una ruta 
+app.use('/', routes() )
+
+app.listen(4000);
+```
+
+
+
+
+
+
 
 
