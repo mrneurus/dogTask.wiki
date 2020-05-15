@@ -87,6 +87,8 @@ Con esto ya disponemos en nuestro [llocalhost:4000](http://localhost:4000) de lo
 
 * [localhost:4000/contacto](http://localhost:4000/contacto)
 
+> Notese que en estos ejemplos nuestro index de ruta , no solo define las mismas , sino que ademas establece la respuestas por cada get o peticion .Esto seria incorrecto de usar, ya que NodeJS nos permite hacernos del Modelo Vsita Controlador, y apreovechar el potencial que tiene la separacion de responsabilidades.
+En el apartado ¿De que va el MVC(Model-View -Controller)? , podemos acercarnos a sus caracteristicas y ver como es la separacion de responsabilidades en un proyecto.
 
 
 
