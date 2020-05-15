@@ -146,7 +146,7 @@ Obtendremos por consola el siguiente mensaje :
 Con esto, podemos ir a nuestro, poniendo el puerto defnido en el index.js  [localhost:4000](http://localhost:4000)
 > obtendremos en el navegador un Cannot GET /.Esto se debe a que no definimos rutas aun para que nuestro servidor devuelva por pantalla la peticion del cliente.
 
-Para ello, ahora crearemos una ruta sencilla para el home . Esto por el momento lo haremos en el index.js, pero en el partado de **routes**, se amplia sobre el tema.
+Para ello, ahora crearemos una ruta sencilla para el home . Esto por el momento lo haremos en el index.js, pero en el partado de [rutas](https://github.com/mrneurus/dogTask/wiki/Rutas(routes)), se amplia sobre el tema.
 
 ```js
 const express = require('express'); 
