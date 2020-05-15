@@ -78,5 +78,5 @@ return router;
 }
 
 ```
-
+Con esto,tenemos una idea basica como funciona el controller, ahora el siguiente paso es meternos con las **Vistas**.
  
